@@ -23,7 +23,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px;
   font-weight: 600; border-radius: 6px; border: 1px solid transparent;
 }
-.btn.accent { background: var(--accent); }
+.btn.accent { background: var(--accent); color: #12152b; }
 .btn.accent:hover { background: #ff8566; }
 .btn.ghost { border-color: #5a637d; color: var(--on-night); }
 .btn.ghost:hover { border-color: var(--curve); color: var(--curve); }
