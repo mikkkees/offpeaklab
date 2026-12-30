@@ -60,8 +60,7 @@ figcaption { font-size: 14px; color: var(--faint); margin-top: 14px; line-height
 
 .lang-divider { margin: clamp(60px, 12vw, 96px) 0 clamp(38px, 7vw, 54px); padding-top: 18px; border-top: 3px solid var(--amber); font-size: 14px; font-weight: 600; color: var(--ink-meta); font-family: var(--kr); }
 
-.end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: clamp(44px, 8vw, 64px); padding-top: 24px; border-top: 1px solid var(--line); }
-.end p { font-size: 14px; color: var(--ink-meta); }
+.end { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: clamp(44px, 8vw, 64px); padding-top: 24px; border-top: 1px solid var(--line); }
 @media (max-width: 460px) { .stats { grid-template-columns: 1fr; } }
 article .rt th, article .cast th { font-size: 14px; font-weight: 600; letter-spacing: 0; text-transform: none; }
 article .rt { font-size: 16px; }
