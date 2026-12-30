@@ -105,6 +105,7 @@ a.btn.ink:hover, .lead:hover .btn.ink { background: #2f3fd0; }
 .contact .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; padding-top: 52px; padding-bottom: 52px; }
 .contact .wrap > div { flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px; }
 .contact p { font-size: 17px; }
+.contact .mail { font-weight: 600; }
 
 footer { background: var(--night); color: var(--on-night-dim); font-size: 14px; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 28px; padding-bottom: 32px; }
